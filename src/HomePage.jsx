@@ -8,15 +8,21 @@ const inputBox=useRef(null)
 
 return(
   <>
-  <main className='h-screen w-screen flex items-center'>
+  <main className='sky h-screen w-screen flex items-center overflow-hidden'>
+    <div className='clouds' aria-hidden='true'>
+      <span className='cloud cloud-one'></span>
+      <span className='cloud cloud-two'></span>
+      <span className='cloud cloud-three'></span>
+      <span className='cloud cloud-four'></span>
+    </div>
     <div ref={contentBox} className='flex items-center  w-full  h-150 justify-center-safe'>
-      <div className='flex flex-col  border rounded-lg  gap-y-20 justify-center-safe  h-full w-2/4'>
-      <h2 className=' h-40 text-6xl flex justify-center items-center'>Find about the Weather</h2>
+      <div className='content-card flex flex-col rounded-3xl gap-y-20 justify-center-safe h-full w-2/4'>
+      <h2 className='weather-title h-40 text-6xl flex justify-center items-center'>Find about the Weather</h2>
       <div ref={inputBox} className='w-full gap-y-10 flex flex-col'>
-       <input type='text' placeholder='Enter a City/Town e.g. London' className='text-center pt-7 text-[40px] h-24 bg-gray-200 pb-5 border-2'>
+       <input type='text' placeholder='Enter a City/Town e.g. London' className='weather-input text-center pt-7 text-[40px] h-24 pb-5'>
        </input>
        <div className='flex justify-center'>
-      <button type='submit' className='bg-blue-200 w-3/10 h-15 text-[30px]'>Enter</button>
+      <button type='submit' className='weather-button w-3/10 h-15 text-[30px]'>Enter</button>
       </div>
       </div>
       </div>
