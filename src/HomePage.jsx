@@ -2,6 +2,7 @@
 import './App.css'
  import {useRef} from 'react'
 function HomePage(){
+
 const contentBox=useRef(null)
 const inputBox=useRef(null)
 
@@ -21,9 +22,7 @@ return(
        <input type='text' placeholder='Enter a City/Town e.g. London' className='weather-input text-center pt-7 text-[40px] h-24 pb-5'>
        </input>
        <div className='flex justify-center'>
-      <button type='submit' className='weather-button w-3/10 h-15 text-[30px]' onClick={()=>{
-
-      }}>Enter</button>
+      <button type='submit' className='weather-button w-3/10 h-15 text-[30px]'>Enter</button>
       </div>
       </div>
       </div>
